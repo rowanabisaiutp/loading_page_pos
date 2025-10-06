@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarga Gratuita - POS Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <i class="fas fa-cash-register"></i>
+                <span>POS Pro</span>
+            </div>
+            <div class="nav-back">
+                <a href="index.html" class="btn btn-outline">
+                    <i class="fas fa-arrow-left"></i>
+                    Volver
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero download-hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Descarga Gratuita</span> de POS Pro
+                </h1>
+                <p class="hero-subtitle">
+                    Comienza a usar el mejor software de punto de venta sin costo alguno. 
+                    Accede a todas las funciones básicas que necesitas para tu negocio.
+                </p>
+                <div class="download-badges">
+                    <div class="download-badge">
+                        <i class="fas fa-download"></i>
+                        <span>Descarga Directa</span>
+                    </div>
+                    <div class="download-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Seguro</span>
+                    </div>
+                    <div class="download-badge">
+                        <i class="fas fa-clock"></i>
+                        <span>Instalación Rápida</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="downloadFreeApp()">
+                        <i class="fas fa-download"></i>
+                        Descargar Gratis
+                    </button>
+                    <button class="btn btn-secondary" onclick="showSystemRequirements()">
+                        <i class="fas fa-info-circle"></i>
+                        Requisitos del Sistema
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="download-illustration">
+                    <i class="fas fa-laptop"></i>
+                    <div class="download-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <span class="progress-text">Listo para descargar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características del Plan Gratuito -->
+    <section class="free-features">
+        <div class="container">
+            <h2 class="section-title">¿Qué Incluye tu Versión Gratuita?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Gestión de Productos</h3>
+                    <p>Administra hasta 100 productos con categorías, precios y stock básico.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cash-register"></i>
+                    </div>
+                    <h3>Ventas Básicas</h3>
+                    <p>Procesa ventas, genera tickets y maneja pagos en efectivo y tarjeta.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Reportes Simples</h3>
+                    <p>Visualiza ventas diarias, productos más vendidos y resumen básico.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>1 Usuario</h3>
+                    <p>Acceso completo para un usuario con todas las funciones básicas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Base de Datos Local</h3>
+                    <p>Almacena toda tu información localmente de forma segura.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte por Email</h3>
+                    <p>Recibe ayuda por email cuando la necesites.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso de Descarga -->
+    <section class="download-process">
+        <div class="container">
+            <h2 class="section-title">Descarga en 3 Pasos Simples</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Descarga el Instalador</h3>
+                        <p>Haz clic en "Descargar Gratis" para obtener el archivo de instalación.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Ejecuta la Instalación</h3>
+                        <p>Ejecuta el archivo descargado y sigue el asistente de instalación.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>¡Comienza a Usar!</h3>
+                        <p>Configura tu negocio y comienza a vender en minutos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requisitos del Sistema -->
+    <section class="system-requirements">
+        <div class="container">
+            <h2 class="section-title">Requisitos del Sistema</h2>
+            <div class="requirements-grid">
+                <div class="requirements-card">
+                    <h3><i class="fas fa-desktop"></i> Windows</h3>
+                    <ul>
+                        <li>Windows 10 o superior (64-bit)</li>
+                        <li>4 GB RAM mínimo (8 GB recomendado)</li>
+                        <li>2 GB de espacio en disco</li>
+                        <li>Procesador Intel i3 o AMD equivalente</li>
+                        <li>Resolución mínima 1024x768</li>
+                    </ul>
+                </div>
+                <div class="requirements-card">
+                    <h3><i class="fab fa-apple"></i> macOS</h3>
+                    <ul>
+                        <li>macOS 10.14 (Mojave) o superior</li>
+                        <li>4 GB RAM mínimo (8 GB recomendado)</li>
+                        <li>2 GB de espacio en disco</li>
+                        <li>Procesador Intel o Apple Silicon</li>
+                        <li>Resolución mínima 1024x768</li>
+                    </ul>
+                </div>
+                <div class="requirements-card">
+                    <h3><i class="fab fa-linux"></i> Linux</h3>
+                    <ul>
+                        <li>Ubuntu 18.04 LTS o superior</li>
+                        <li>4 GB RAM mínimo (8 GB recomendado)</li>
+                        <li>2 GB de espacio en disco</li>
+                        <li>Procesador x86_64 compatible</li>
+                        <li>Resolución mínima 1024x768</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿La versión gratuita tiene limitaciones de tiempo?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, la versión gratuita no tiene límite de tiempo. Puedes usarla indefinidamente con las funciones incluidas.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Puedo actualizar a un plan de pago más adelante?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, en cualquier momento puedes actualizar a un plan de pago para acceder a más funciones y usuarios.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Mis datos se perderán si actualizo?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, todos tus datos se mantienen intactos al actualizar. El proceso es completamente seguro.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>¿Necesito conexión a internet para usar la app?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>La versión gratuita funciona completamente offline. Solo necesitas internet para actualizaciones y soporte.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA de Descarga -->
+    <section class="download-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para Transformar tu Negocio?</h2>
+                <p>Únete a miles de empresarios que ya confían en POS Pro para gestionar sus ventas.</p>
+                <button class="btn btn-primary btn-large" onclick="downloadFreeApp()">
+                    <i class="fas fa-download"></i>
+                    Descargar POS Pro Gratis
+                </button>
+                <p class="cta-note">No requiere tarjeta de crédito • Instalación en 2 minutos • Soporte incluido</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-cash-register"></i>
+                        <span>POS Pro</span>
+                    </div>
+                    <p>El software de punto de venta más confiable para tu negocio.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="index.html#caracteristicas">Características</a></li>
+                        <li><a href="index.html#precios">Precios</a></li>
+                        <li><a href="#">Integraciones</a></li>
+                        <li><a href="#">API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li><a href="#">Centro de ayuda</a></li>
+                        <li><a href="#">Documentación</a></li>
+                        <li><a href="#">Comunidad</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Acerca de nosotros</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreras</a></li>
+                        <li><a href="#">Prensa</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 POS Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Requisitos del Sistema -->
+    <div class="modal" id="systemRequirementsModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeSystemRequirements()">&times;</span>
+            <h3>Requisitos del Sistema Detallados</h3>
+            <div class="requirements-detail">
+                <div class="requirement-category">
+                    <h4><i class="fas fa-microchip"></i> Procesador</h4>
+                    <p>Intel Core i3 de 2.0 GHz o AMD equivalente. Para mejor rendimiento, Intel i5 o superior.</p>
+                </div>
+                <div class="requirement-category">
+                    <h4><i class="fas fa-memory"></i> Memoria RAM</h4>
+                    <p>Mínimo 4 GB, recomendado 8 GB o más para operaciones fluidas.</p>
+                </div>
+                <div class="requirement-category">
+                    <h4><i class="fas fa-hdd"></i> Almacenamiento</h4>
+                    <p>2 GB de espacio libre para la instalación. SSD recomendado para mejor rendimiento.</p>
+                </div>
+                <div class="requirement-category">
+                    <h4><i class="fas fa-desktop"></i> Sistema Operativo</h4>
+                    <p>Windows 10/11, macOS 10.14+, Ubuntu 18.04+ o distribuciones Linux compatibles.</p>
+                </div>
+                <div class="requirement-category">
+                    <h4><i class="fas fa-network-wired"></i> Conectividad</h4>
+                    <p>Conexión a internet opcional para actualizaciones y soporte técnico.</p>
+                </div>
+            </div>
+            <button class="btn btn-primary" onclick="closeSystemRequirements()">Entendido</button>
+        </div>
+    </div>
+
+    <script src="descarga-gratuita.js"></script>
+</body>
+</html>

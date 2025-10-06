@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos de Pago - POS Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <i class="fas fa-cash-register"></i>
+                <span>POS Pro</span>
+            </div>
+            <div class="nav-back">
+                <a href="index.html" class="btn btn-outline">
+                    <i class="fas fa-arrow-left"></i>
+                    Volver
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero payment-hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Métodos de Pago</span> Seguros y Confiables
+                </h1>
+                <p class="hero-subtitle">
+                    Elige la forma más conveniente de pagar por tu plan de POS Pro. 
+                    Todas las transacciones están protegidas con la más alta seguridad.
+                </p>
+                <div class="payment-security">
+                    <div class="security-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>SSL 256-bit</span>
+                    </div>
+                    <div class="security-badge">
+                        <i class="fas fa-lock"></i>
+                        <span>Encriptado</span>
+                    </div>
+                    <div class="security-badge">
+                        <i class="fas fa-credit-card"></i>
+                        <span>PCI DSS</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="payment-illustration">
+                    <i class="fas fa-credit-card"></i>
+                    <div class="card-stack">
+                        <div class="card card-1"></div>
+                        <div class="card card-2"></div>
+                        <div class="card card-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Métodos de Pago -->
+    <section class="payment-methods">
+        <div class="container">
+            <h2 class="section-title">Opciones de Pago Disponibles</h2>
+            
+            <!-- Tarjetas de Crédito/Débito -->
+            <div class="payment-category">
+                <h3 class="category-title">
+                    <i class="fas fa-credit-card"></i>
+                    Tarjetas de Crédito y Débito
+                </h3>
+                <div class="payment-grid">
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-visa"></i>
+                        </div>
+                        <h4>Visa</h4>
+                        <p>Aceptamos todas las tarjetas Visa</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-mastercard"></i>
+                        </div>
+                        <h4>Mastercard</h4>
+                        <p>Tarjetas Mastercard aceptadas</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-amex"></i>
+                        </div>
+                        <h4>American Express</h4>
+                        <p>Amex también es bienvenida</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h4>Otras Tarjetas</h4>
+                        <p>Diners, Discover y más</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagos Digitales -->
+            <div class="payment-category">
+                <h3 class="category-title">
+                    <i class="fas fa-mobile-alt"></i>
+                    Pagos Digitales
+                </h3>
+                <div class="payment-grid">
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-paypal"></i>
+                        </div>
+                        <h4>PayPal</h4>
+                        <p>Pago rápido y seguro</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-apple-pay"></i>
+                        </div>
+                        <h4>Apple Pay</h4>
+                        <p>Pago con tu iPhone</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-google-pay"></i>
+                        </div>
+                        <h4>Google Pay</h4>
+                        <p>Pago con Android</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                        <h4>Transferencias</h4>
+                        <p>Pagos bancarios directos</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Criptomonedas -->
+            <div class="payment-category">
+                <h3 class="category-title">
+                    <i class="fab fa-bitcoin"></i>
+                    Criptomonedas
+                </h3>
+                <div class="payment-grid">
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-bitcoin"></i>
+                        </div>
+                        <h4>Bitcoin</h4>
+                        <p>Pago con BTC</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fab fa-ethereum"></i>
+                        </div>
+                        <h4>Ethereum</h4>
+                        <p>Pago con ETH</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h4>USDT</h4>
+                        <p>Pago con Tether</p>
+                    </div>
+                    <div class="payment-card">
+                        <div class="payment-icon">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <h4>Wallet</h4>
+                        <p>Otras criptomonedas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Descarga Directa para Plan Básico -->
+    <section class="direct-download" id="directDownloadSection" style="display: none;">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-icon">
+                    <i class="fas fa-download"></i>
+                </div>
+                <h2 class="section-title">¡Descarga Directa del Plan Básico!</h2>
+                <p class="download-description">
+                    Tu plan básico está listo para descargar. No necesitas ingresar métodos de pago 
+                    ya que este plan es completamente gratuito.
+                </p>
+                <div class="download-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Acceso inmediato al software</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Sin tarjeta de crédito requerida</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Instalación en menos de 2 minutos</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-large" onclick="downloadBasicPlan()">
+                    <i class="fas fa-download"></i>
+                    Descargar Plan Básico
+                </button>
+                <p class="download-note">
+                    <i class="fas fa-info-circle"></i>
+                    El archivo se descargará automáticamente a tu carpeta de descargas
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Pago -->
+    <section class="payment-form-section">
+        <div class="container">
+            <h2 class="section-title">Completar tu Compra</h2>
+            <div class="payment-form-container">
+                <form class="payment-form" id="paymentForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cardNumber">Número de Tarjeta</label>
+                            <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cardName">Nombre en la Tarjeta</label>
+                            <input type="text" id="cardName" name="cardName" placeholder="Juan Pérez" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry">Fecha de Expiración</label>
+                            <input type="text" id="expiry" name="expiry" placeholder="MM/AA" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email para Factura</label>
+                            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group form-checkbox">
+                            <label>
+                                <input type="checkbox" name="terms" required>
+                                Acepto los <a href="#">términos y condiciones</a> y <a href="#">política de privacidad</a>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large btn-full">
+                        <i class="fas fa-lock"></i>
+                        Pagar de Forma Segura
+                    </button>
+                </form>
+                
+                <div class="payment-summary">
+                    <h3>Resumen de tu Compra</h3>
+                    <div class="plan-details">
+                        <div class="plan-name">
+                            <i class="fas fa-crown"></i>
+                            <span>Plan Profesional</span>
+                        </div>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">59</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <h4>Incluye:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Productos ilimitados</li>
+                            <li><i class="fas fa-check"></i> Hasta 5 usuarios</li>
+                            <li><i class="fas fa-check"></i> Reportes avanzados</li>
+                            <li><i class="fas fa-check"></i> Integración con e-commerce</li>
+                            <li><i class="fas fa-check"></i> Soporte prioritario</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="total-section">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span>$59.00</span>
+                        </div>
+                        <div class="total-row">
+                            <span>IVA (16%):</span>
+                            <span>$9.44</span>
+                        </div>
+                        <div class="total-row total-final">
+                            <span>Total:</span>
+                            <span>$68.44</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garantías de Seguridad -->
+    <section class="security-guarantees">
+        <div class="container">
+            <h2 class="section-title">Tu Seguridad es Nuestra Prioridad</h2>
+            <div class="security-grid">
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Encriptación SSL</h3>
+                    <p>Todos los datos se transmiten con encriptación SSL de 256 bits, el mismo nivel que usan los bancos.</p>
+                </div>
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>PCI DSS Compliant</h3>
+                    <p>Cumplimos con los estándares más altos de seguridad para el procesamiento de pagos con tarjetas.</p>
+                </div>
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-eye-slash"></i>
+                    </div>
+                    <h3>Datos Protegidos</h3>
+                    <p>Nunca almacenamos información completa de tu tarjeta. Solo procesamos el pago de forma segura.</p>
+                </div>
+                <div class="security-card">
+                    <div class="security-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte 24/7</h3>
+                    <p>Nuestro equipo de seguridad está disponible las 24 horas para resolver cualquier duda o problema.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-cash-register"></i>
+                        <span>POS Pro</span>
+                    </div>
+                    <p>El software de punto de venta más confiable para tu negocio.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="index.html#caracteristicas">Características</a></li>
+                        <li><a href="index.html#precios">Precios</a></li>
+                        <li><a href="#">Integraciones</a></li>
+                        <li><a href="#">API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li><a href="#">Centro de ayuda</a></li>
+                        <li><a href="#">Documentación</a></li>
+                        <li><a href="#">Comunidad</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Acerca de nosotros</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreras</a></li>
+                        <li><a href="#">Prensa</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 POS Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="pagos.js"></script>
+</body>
+</html>
